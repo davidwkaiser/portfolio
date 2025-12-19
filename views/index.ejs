@@ -94,30 +94,24 @@
                 </div>
 
                 <div class="owl-carousel owl-theme">
-                    <div class="skill">
-                        <span class="chart" data-percent="90">
-                            <span class="percent">90%</span>
-                            <canvas height="152" width="152"></canvas>
-                        </span>
-                        <h4>Java / SpringBoot</h4>
-                        <p>Used in most of my projects</p>
-                    </div>
-                    <div class="skill">
-                        <span class="chart" data-percent="70">
-                            <span class="percent">70%</span>
-                            <canvas height="152" width="152"></canvas>
-                        </span>
-                        <h4>ReactJS</h4>
-                        <p>When we need a front end</p>
-                    </div>
-                    <div class="skill">
+                    <% for(var i=0; i<data.skills.length; i++) {%>
+                        <div class="skill">
+                            <span class="chart" data-percent=<%= data.skills[i].percent %>>
+                                <span class="percent"><%= data.skills[i].percent %>%</span>
+                                <canvas height="152" width="152"></canvas>
+                            </span>
+                            <h4><%= data.skills[i].name %></h4>
+                            <p><%= data.skills[i].description %></p>
+                        </div>
+                    <% } %>
+                    <!-- <div class="skill">
                         <span class="chart" data-percent="50">
                             <span class="percent">50%</span>
                             <canvas height="152" width="152"></canvas>
                         </span>
                         <h4>DevOps</h4>
                         <p>GCP / AWS / Cloud Foundry</p>
-                    </div>
+                    </div> -->
                     <div class="skill">
                         <span class="chart" data-percent="70">
                             <span class="percent">70%</span>
