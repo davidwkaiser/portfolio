@@ -108,58 +108,21 @@
     <div id="stats" class="statsSection section">
         <div class="container">
             <div class="row">
-                <div class="col-md-3 col-sm-6">
-                    <div class="squareItem">
-                        <div class="squareInnerContainer">
-                            <div class="squareIcon">
-                                <i class="fa-solid fa-clock"></i>
-                            </div>
-                            <div class="squareContent">
-                                <h2 class="counter">124</h2>
-                                <h3>Clients</h3>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-3 col-sm-6">
-                    <div class="squareItem">
-                        <div class="squareInnerContainer">
-                            <div class="squareIcon">
-                                <i class="fa-solid fa-clock"></i>
-                            </div>
-                            <div class="squareContent">
-                                <h2 class="counter">124</h2>
-                                <h3>Clients</h3>
+                <% for(var i=0; i<data.stats.length; i++) {%>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="squareItem">
+                            <div class="squareInnerContainer">
+                                <div class="squareIcon">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div class="squareContent">
+                                    <h2 class="counter"><%= data.stats[i].number %></h2>
+                                    <h3><%= data.stats[i].title %></h3>
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div>                    
-                 <div class="col-md-3 col-sm-6">
-                    <div class="squareItem">
-                        <div class="squareInnerContainer">
-                            <div class="squareIcon">
-                                <i class="fa-solid fa-clock"></i>
-                            </div>
-                            <div class="squareContent">
-                                <h2 class="counter">124</h2>
-                                <h3>Clients</h3>
-                            </div>
-                        </div>
-                    </div>
-                </div>                    
-                 <div class="col-md-3 col-sm-6">
-                    <div class="squareItem">
-                        <div class="squareInnerContainer">
-                            <div class="squareIcon">
-                                <i class="fa-solid fa-clock"></i>
-                            </div>
-                            <div class="squareContent">
-                                <h2 class="counter">124</h2>
-                                <h3>Clients</h3>
-                            </div>
-                        </div>
-                    </div> 
-                </div>
+                <% } %>
             </div>
         </div>
     </div>

@@ -32,5 +32,23 @@ export const data = {
         name: "Ruby on Rails",
         description: "Legacy Systems"
         },
+    ],
+    stats:[
+        {
+        title: "Clients",
+        number: 124
+        },
+        {
+        title: "Clients",
+        number: 124
+        },        
+        {
+        title: "Clients",
+        number: 124
+        },
+        {
+        title: "Clients",
+        number: 124
+        }
     ]
 }
