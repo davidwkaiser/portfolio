@@ -13,9 +13,24 @@ export const data = {
         description: "When we need a front end"
         },
         {
-        percent: "50",
+        percent: "60",
         name: "DevOps",
         description: "GCP / AWS / Cloud Foundry"
-        }
+        },
+        {
+        percent: "80",
+        name: "Debugging",
+        description: "Fastest bug hunter in the 'verse"
+        },
+        {
+        percent: "70",
+        name: "NodeJS",
+        description: "Scripting and lightweight backends"
+        },
+        {
+        percent: "50",
+        name: "Ruby on Rails",
+        description: "Legacy Systems"
+        },
     ]
 }
