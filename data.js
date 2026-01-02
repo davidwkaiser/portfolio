@@ -1,3 +1,9 @@
+
+const aboutMe = [
+    "I am an experienced Software Engineer and team leader. I create full-stack apps (primarily Java / Springboot + ReactJS) on Google Cloud Platform and Amazon Web Services. I write clean, functional, readable code quickly, and I am particularly good at debugging. I have created and led performant teams which mainitain a high operating tempo for deploying new features.", 
+    "I speak Russian and Spanish at a professional level, and Polish and French at a more functional level. I have worked with multinational teams to deliver high-quality software and ensure uptime for our applications. Because my background includes time spent in Finance, Sales, Marketing and Operations, I serve as a translator between the business and technology functions."
+]; 
+
 export const data = {
     personalName: "David Kaiser",
     email: "davidwkaiser@gmail.com",
@@ -9,6 +15,11 @@ export const data = {
         description: "Used in most of my projects"
         },
         {
+        percent: "80",
+        name: "Debugging",
+        description: "Fastest bug hunter in the 'verse"
+        },        
+        {
         percent: "70",
         name: "ReactJS",
         description: "When we need a front end"
@@ -19,12 +30,7 @@ export const data = {
         description: "GCP / AWS / Cloud Foundry"
         },
         {
-        percent: "80",
-        name: "Debugging",
-        description: "Fastest bug hunter in the 'verse"
-        },
-        {
-        percent: "70",
+        percent: "60",
         name: "NodeJS",
         description: "Scripting and lightweight backends"
         },
@@ -36,22 +42,21 @@ export const data = {
     ],
     stats:[
         {
-        title: "Clients",
-        number: 124
+        title: "Applications Built",
+        number: 12
         },
         {
-        title: "Clients",
-        number: 124
+        title: "Promotions Earned",
+        number: 5
         },        
         {
-        title: "Clients",
-        number: 124
+        title: "Teams Led",
+        number: 4
         },
         {
-        title: "Clients",
-        number: 124
+        title: "Conference Talks Given",
+        number: 3
         }
     ]
 }
 
-const aboutMe = "I am a passionate and experienced software developer with a strong background in Java and Spring Boot. I have worked on a variety of projects, from small-scale applications to large-scale enterprise systems. My expertise extends to front-end development using ReactJS and NodeJS, as well as DevOps practices on platforms like GCP, AWS, and Cloud Foundry. I am known for my ability to quickly identify and resolve issues, making me a valuable asset to any team. In my free time, I enjoy exploring new technologies and contributing to open-source projects.";
