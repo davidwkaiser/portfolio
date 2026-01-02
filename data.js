@@ -57,6 +57,36 @@ export const data = {
         title: "Conference Talks Given",
         number: 3
         }
+    ],
+    portfolioItems: [
+        {
+            class: "apps",
+            dataCaption: "Fireplace App 1"
+        },
+        {
+            class: "me",
+            dataCaption: "Fireplace App 2"
+        },  
+        {
+            class: "websites",
+            dataCaption: "Fireplace App 3"
+        }, 
+        {
+            class: "me",
+            dataCaption: "Fireplace App 4"
+        }, 
+        {
+            class: "websites",
+            dataCaption: "Fireplace App 5"
+        }, 
+        {
+            class: "me",
+            dataCaption: "Fireplace App 6"
+        }, 
+        {
+            class: "apps",
+            dataCaption: "Fireplace App 7"
+        }    
     ]
 }
 
