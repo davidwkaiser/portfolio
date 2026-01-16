@@ -12,7 +12,7 @@ app.set('view engine', 'ejs');
 app.set('views', './views');
 
 app.get('/', (req, res) => {
-  res.render('index', { message: 'THIS WORKS', data: data });
+  res.render('index', { data: data });
 });
 
 app.listen(port, () => {

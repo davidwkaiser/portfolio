@@ -10,52 +10,52 @@ export const data = {
     aboutMe: aboutMe,
     skills: [
         {
-        percent: "90",
-        name: "Java / Springboot",
-        description: "Used in most of my projects"
+            percent: "90",
+            name: "Java / Springboot",
+            description: "Used in most of my projects"
         },
         {
-        percent: "80",
-        name: "Debugging",
-        description: "Fastest bug hunter in the 'verse"
+            percent: "80",
+            name: "Debugging",
+            description: "Fastest bug hunter in the 'verse"
         },        
         {
-        percent: "70",
-        name: "ReactJS",
-        description: "When we need a front end"
+            percent: "70",
+            name: "ReactJS",
+            description: "When we need a front end"
         },
         {
-        percent: "60",
-        name: "DevOps",
-        description: "GCP / AWS / Cloud Foundry"
+            percent: "60",
+            name: "DevOps",
+            description: "GCP / AWS / Cloud Foundry"
         },
         {
-        percent: "60",
-        name: "NodeJS",
-        description: "Scripting and lightweight backends"
+            percent: "60",
+            name: "NodeJS",
+            description: "Scripting and lightweight backends"
         },
         {
-        percent: "50",
-        name: "Ruby on Rails",
-        description: "Legacy Systems"
+            percent: "50",
+            name: "Ruby on Rails",
+            description: "Legacy Systems"
         },
     ],
     stats:[
         {
-        title: "Applications Built",
-        number: 12
+            title: "Applications Built",
+            number: 12
         },
         {
-        title: "Promotions Earned",
-        number: 5
+            title: "Promotions Earned",
+            number: 5
         },        
         {
-        title: "Teams Led",
-        number: 4
+            title: "Teams Led",
+            number: 4
         },
         {
-        title: "Conference Talks Given",
-        number: 3
+            title: "Conference Talks Given",
+            number: 3
         }
     ],
     portfolioItems: [
@@ -88,5 +88,4 @@ export const data = {
             dataCaption: "Fireplace App 7"
         }    
     ]
-}
-
+};
