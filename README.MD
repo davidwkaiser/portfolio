@@ -10,5 +10,5 @@
 [x] New examples for Stats
 [x] Wire up colors (https://www.w3schools.com/css/css3_variables.asp)
 [ ] New examples for Portoflio
-[ ] Push to Github
+[x] Push to Github
 [ ] Deploy
