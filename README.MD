@@ -8,6 +8,7 @@
 [x] Wire up Portfolio
 [x] Wire up text for about me
 [x] New examples for Stats
+[x] Wire up colors (https://www.w3schools.com/css/css3_variables.asp)
 [ ] New examples for Portoflio
 [ ] Push to Github
 [ ] Deploy
